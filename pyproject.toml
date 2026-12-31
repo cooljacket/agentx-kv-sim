@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentx-kv-sim"
+version = "0.1.0"
+description = "Standardized Agentic DAG trace loader, closed-loop replayer, and pure-CPU multi-tier KV cache simulator for SGLang/AgentX Weka workloads."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "cooljacket"}]
+
+[project.scripts]
+agentx-kv-bench = "agentx_kv_sim.benchmark:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
